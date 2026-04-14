@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+cauris/__init__.py
+cauris/client.py
+cauris/resources.py
+cauris.egg-info/PKG-INFO
+cauris.egg-info/SOURCES.txt
+cauris.egg-info/dependency_links.txt
+cauris.egg-info/requires.txt
+cauris.egg-info/top_level.txt
